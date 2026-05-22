@@ -1,330 +1,333 @@
-```html
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>PinkGlow Fashion</title>
+<html>
+  <!doctype html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>PinkGlow Fashion</title>
 
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+      <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+      />
 
-    <style>
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-        font-family: "Poppins", sans-serif;
-      }
-
-      body {
-        background: #fff;
-        color: #222;
-      }
-
-      /* NAVBAR (ZARA STYLE MINIMAL) */
-      nav {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 12px 6%;
-        border-bottom: 1px solid #eee;
-        position: sticky;
-        top: 0;
-        background: white;
-        z-index: 1000;
-      }
-
-      .logo {
-        font-size: 20px;
-        font-weight: 700;
-        color: #801e8d;
-        letter-spacing: 2px;
-      }
-
-      nav ul {
-        display: flex;
-        gap: 25px;
-        list-style: none;
-      }
-
-      nav ul li a {
-        text-decoration: none;
-        color: #333;
-        font-size: 14px;
-        font-weight: 500;
-      }
-
-      nav ul li a:hover {
-        color: #801e8d;
-      }
-
-      /* HERO (EDITORIAL ZARA STYLE) */
-      .hero {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 60px 6%;
-        gap: 40px;
-      }
-
-      .hero-text {
-        flex: 1;
-      }
-
-      .hero-text h1 {
-        font-size: 3.2rem;
-        font-weight: 700;
-        color: #111;
-        margin-bottom: 15px;
-      }
-
-      .hero-text span {
-        color: #801e8d;
-      }
-
-      .hero-text p {
-        color: #666;
-        margin-bottom: 25px;
-        line-height: 1.6;
-      }
-
-      .hero-btn {
-        background: #801e8d;
-        color: white;
-        padding: 14px 28px;
-        border: none;
-        cursor: pointer;
-        border-radius: 3px;
-        font-weight: 600;
-      }
-
-      .hero-btn:hover {
-        opacity: 0.9;
-      }
-
-      .hero-img img {
-        width: 420px;
-        border-radius: 10px;
-      }
-
-      /* CATEGORY BAR (SHEIN STYLE FILTERS) */
-      .categories {
-        display: flex;
-        justify-content: center;
-        gap: 15px;
-        padding: 20px;
-        border-top: 1px solid #eee;
-        border-bottom: 1px solid #eee;
-      }
-
-      .cat {
-        padding: 8px 16px;
-        border: 1px solid #ddd;
-        border-radius: 20px;
-        font-size: 13px;
-        cursor: pointer;
-        transition: 0.3s;
-      }
-
-      .cat:hover {
-        background: #801e8d;
-        color: white;
-        border-color: #801e8d;
-      }
-
-      /* PRODUCT GRID (SHEIN STYLE) */
-      .products {
-        padding: 40px 6%;
-      }
-
-      .section-title {
-        font-size: 18px;
-        margin-bottom: 20px;
-        color: #333;
-      }
-
-      .grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-        gap: 25px;
-      }
-
-      /* PRODUCT CARD */
-      .card {
-        border: 1px solid #eee;
-        overflow: hidden;
-        transition: 0.3s;
-        position: relative;
-      }
-
-      .card:hover {
-        transform: translateY(-5px);
-        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
-      }
-
-      .card img {
-        width: 100%;
-        height: 280px;
-        object-fit: cover;
-      }
-
-      /* QUICK ACTION */
-      .quick {
-        position: absolute;
-        bottom: 100px;
-        left: 0;
-        right: 0;
-        text-align: center;
-        opacity: 0;
-        transition: 0.3s;
-      }
-
-      .card:hover .quick {
-        opacity: 1;
-      }
-
-      .quick button {
-        background: #801e8d;
-        color: white;
-        border: none;
-        padding: 8px 14px;
-        font-size: 12px;
-        border-radius: 20px;
-      }
-
-      /* INFO */
-      .info {
-        padding: 10px;
-      }
-
-      .price {
-        color: #801e8d;
-        font-weight: 600;
-      }
-
-      /* FOOTER (ZARA CLEAN) */
-      footer {
-        border-top: 1px solid #eee;
-        text-align: center;
-        padding: 20px;
-        font-size: 13px;
-        color: #777;
-        width: 100%;
-      }
-
-      /* RESPONSIVE */
-      @media (max-width: 768px) {
-        .hero {
-          flex-direction: column;
-          text-align: center;
+      <style>
+        * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+          font-family: "Poppins", sans-serif;
         }
 
-        .hero-img img {
-          width: 100%;
+        body {
+          background: #fff;
+          color: #222;
+        }
+
+        /* NAVBAR (ZARA STYLE MINIMAL) */
+        nav {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 12px 6%;
+          border-bottom: 1px solid #eee;
+          position: sticky;
+          top: 0;
+          background: white;
+          z-index: 1000;
+        }
+
+        .logo {
+          font-size: 20px;
+          font-weight: 700;
+          color: #801e8d;
+          letter-spacing: 2px;
         }
 
         nav ul {
-          display: none;
+          display: flex;
+          gap: 25px;
+          list-style: none;
         }
-      }
-    </style>
-  </head>
 
-  <body>
-    <!-- NAV -->
-    <nav>
-      <div class="logo">PINKGLOW</div>
-      <ul>
-        <li><a href="#">New</a></li>
-        <li><a href="#">Dresses</a></li>
-        <li><a href="#">Bags</a></li>
-        <li><a href="#">Beauty</a></li>
-      </ul>
-    </nav>
+        nav ul li a {
+          text-decoration: none;
+          color: #333;
+          font-size: 14px;
+          font-weight: 500;
+        }
 
-    <!-- HERO -->
-    <section class="hero">
-      <div class="hero-text">
-        <h1>Shop All Things <span>Ladies</span></h1>
-        <p>
-          Modern fashion essentials inspired by luxury street style. Dresses,
-          handbags, beauty — all in one place.
-        </p>
-        <button class="hero-btn">Shop Now</button>
+        nav ul li a:hover {
+          color: #801e8d;
+        }
+
+        /* HERO (EDITORIAL ZARA STYLE) */
+        .hero {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 60px 6%;
+          gap: 40px;
+        }
+
+        .hero-text {
+          flex: 1;
+        }
+
+        .hero-text h1 {
+          font-size: 3.2rem;
+          font-weight: 700;
+          color: #111;
+          margin-bottom: 15px;
+        }
+
+        .hero-text span {
+          color: #801e8d;
+        }
+
+        .hero-text p {
+          color: #666;
+          margin-bottom: 25px;
+          line-height: 1.6;
+        }
+
+        .hero-btn {
+          background: #801e8d;
+          color: white;
+          padding: 14px 28px;
+          border: none;
+          cursor: pointer;
+          border-radius: 3px;
+          font-weight: 600;
+        }
+
+        .hero-btn:hover {
+          opacity: 0.9;
+        }
+
+        .hero-img img {
+          width: 420px;
+          border-radius: 10px;
+        }
+
+        /* CATEGORY BAR (SHEIN STYLE FILTERS) */
+        .categories {
+          display: flex;
+          justify-content: center;
+          gap: 15px;
+          padding: 20px;
+          border-top: 1px solid #eee;
+          border-bottom: 1px solid #eee;
+        }
+
+        .cat {
+          padding: 8px 16px;
+          border: 1px solid #ddd;
+          border-radius: 20px;
+          font-size: 13px;
+          cursor: pointer;
+          transition: 0.3s;
+        }
+
+        .cat:hover {
+          background: #801e8d;
+          color: white;
+          border-color: #801e8d;
+        }
+
+        /* PRODUCT GRID (SHEIN STYLE) */
+        .products {
+          padding: 40px 6%;
+        }
+
+        .section-title {
+          font-size: 18px;
+          margin-bottom: 20px;
+          color: #333;
+        }
+
+        .grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+          gap: 25px;
+        }
+
+        /* PRODUCT CARD */
+        .card {
+          border: 1px solid #eee;
+          overflow: hidden;
+          transition: 0.3s;
+          position: relative;
+        }
+
+        .card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        .card img {
+          width: 100%;
+          height: 280px;
+          object-fit: cover;
+        }
+
+        /* QUICK ACTION */
+        .quick {
+          position: absolute;
+          bottom: 100px;
+          left: 0;
+          right: 0;
+          text-align: center;
+          opacity: 0;
+          transition: 0.3s;
+        }
+
+        .card:hover .quick {
+          opacity: 1;
+        }
+
+        .quick button {
+          background: #801e8d;
+          color: white;
+          border: none;
+          padding: 8px 14px;
+          font-size: 12px;
+          border-radius: 20px;
+        }
+
+        /* INFO */
+        .info {
+          padding: 10px;
+        }
+
+        .price {
+          color: #801e8d;
+          font-weight: 600;
+        }
+
+        /* FOOTER (ZARA CLEAN) */
+        footer {
+          border-top: 1px solid #eee;
+          text-align: center;
+          padding: 20px;
+          font-size: 13px;
+          color: #777;
+          width: 100%;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+          .hero {
+            flex-direction: column;
+            text-align: center;
+          }
+
+          .hero-img img {
+            width: 100%;
+          }
+
+          nav ul {
+            display: none;
+          }
+        }
+      </style>
+    </head>
+
+    <body>
+      <!-- NAV -->
+      <nav>
+        <div class="logo">PINKGLOW</div>
+        <ul>
+          <li><a href="#">New</a></li>
+          <li><a href="#">Dresses</a></li>
+          <li><a href="#">Bags</a></li>
+          <li><a href="#">Beauty</a></li>
+        </ul>
+      </nav>
+
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-text">
+          <h1>Shop All Things <span>Ladies</span></h1>
+          <p>
+            Modern fashion essentials inspired by luxury street style. Dresses,
+            handbags, beauty — all in one place.
+          </p>
+          <button class="hero-btn">Shop Now</button>
+        </div>
+
+        <div class="hero-img">
+          <img
+            src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1000"
+          />
+        </div>
+      </section>
+
+      <!-- CATEGORY FILTER -->
+      <div class="categories">
+        <div class="cat">All</div>
+        <div class="cat">Dresses</div>
+        <div class="cat">Bags</div>
+        <div class="cat">Lipstick</div>
+        <div class="cat">New In</div>
       </div>
 
-      <div class="hero-img">
-        <img
-          src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1000"
-        />
-      </div>
-    </section>
+      <!-- PRODUCTS -->
+      <section class="products">
+        <div class="section-title">Trending Now</div>
 
-    <!-- CATEGORY FILTER -->
-    <div class="categories">
-      <div class="cat">All</div>
-      <div class="cat">Dresses</div>
-      <div class="cat">Bags</div>
-      <div class="cat">Lipstick</div>
-      <div class="cat">New In</div>
-    </div>
+        <div class="grid">
+          <div class="card">
+            <img
+              src="https://images.unsplash.com/photo-1496747611176-843222e1e57c"
+            />
+            <div class="quick"><button>Add to Cart</button></div>
+            <div class="info">
+              <h4>Elegant Dress</h4>
+              <div class="price">$49</div>
+            </div>
+          </div>
 
-    <!-- PRODUCTS -->
-    <section class="products">
-      <div class="section-title">Trending Now</div>
+          <div class="card">
+            <img
+              src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b"
+            />
+            <div class="quick"><button>Add to Cart</button></div>
+            <div class="info">
+              <h4>Luxury Bag</h4>
+              <div class="price">$35</div>
+            </div>
+          </div>
 
-      <div class="grid">
-        <div class="card">
-          <img
-            src="https://images.unsplash.com/photo-1496747611176-843222e1e57c"
-          />
-          <div class="quick"><button>Add to Cart</button></div>
-          <div class="info">
-            <h4>Elegant Dress</h4>
-            <div class="price">$49</div>
+          <div class="card">
+            <img
+              src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f"
+            />
+            <div class="quick"><button>Add to Cart</button></div>
+            <div class="info">
+              <h4>Lipstick Set</h4>
+              <div class="price">$25</div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img
+              src="https://images.unsplash.com/photo-1483985988355-763728e1935b"
+            />
+            <div class="quick"><button>Add to Cart</button></div>
+            <div class="info">
+              <h4>Summer Outfit</h4>
+              <div class="price">$60</div>
+            </div>
           </div>
         </div>
+      </section>
 
-        <div class="card">
-          <img
-            src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b"
-          />
-          <div class="quick"><button>Add to Cart</button></div>
-          <div class="info">
-            <h4>Luxury Bag</h4>
-            <div class="price">$35</div>
-          </div>
-        </div>
-
-        <div class="card">
-          <img
-            src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f"
-          />
-          <div class="quick"><button>Add to Cart</button></div>
-          <div class="info">
-            <h4>Lipstick Set</h4>
-            <div class="price">$25</div>
-          </div>
-        </div>
-
-        <div class="card">
-          <img
-            src="https://images.unsplash.com/photo-1483985988355-763728e1935b"
-          />
-          <div class="quick"><button>Add to Cart</button></div>
-          <div class="info">
-            <h4>Summer Outfit</h4>
-            <div class="price">$60</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer>© 2026 PinkGlow Fashion • Inspired by modern retail design</footer>
-  </body>
+      <!-- FOOTER -->
+      <footer>
+        © 2026 PinkGlow Fashion • Inspired by modern retail design
+      </footer>
+    </body>
+  </html>
+  ```
 </html>
-```
